@@ -13,4 +13,4 @@ Supported Mp3 Players via [Rockbox](https://www.rockbox.org/)
 
 Hak5's [Payloads](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads)
 
-Copy [binary files to windows](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---reverse-shell)
+Script to Copy [binary files to windows](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payload---reverse-shell)
