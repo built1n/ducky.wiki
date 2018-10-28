@@ -1,9 +1,9 @@
-# Welcome to the ducky wiki!
+# Welcome to the Ducky wiki!
 
 
 ## What is Ducky?
 
-Ducky is a BASIC-like programming language originally inspired by Duckyscript, the USB Rubber Ducky's scripting language.
+Ducky is a BASIC-like programming language originally inspired by [Duckyscript](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Duckyscript), the USB Rubber Ducky's scripting language.
 
 ## Devices that support Ducky?
 
