@@ -19,7 +19,9 @@ Afterwards from your Rockbox source directory run:
 
 `git checkout ducky`
 
-`git fetch http://gerrit.rockbox.org/rockbox refs/changes/12/1212/33 && git checkout FETCH_HEAD`
+`git fetch http://gerrit.rockbox.org/rockbox refs/changes/12/1212/33`
+
+`git checkout FETCH_HEAD`
 
 And compile Rockbox for your target.
 
