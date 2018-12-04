@@ -14,10 +14,13 @@ You'll have to roll your own Rockbox build to run ducky from your mp3 player.
 We won't go into detail on how to build Rockbox, so please see the [Rockbox development guide](https://www.rockbox.org/wiki/DevelopmentGuide) and the [How to compile guide](https://www.rockbox.org/wiki/HowToCompile) via rockbox wiki.
 
 Afterwards from your Rockbox source directory run:
-`
-git branch ducky
-git checkout ducky
-`
+
+`git branch ducky`
+
+`git checkout ducky`
+
+`git fetch http://gerrit.rockbox.org/rockbox refs/changes/12/1212/33 && git checkout FETCH_HEAD`
+
 And compile Rockbox for your target.
 
 ## Ducky Resources
